@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Killswitch.gg — The Esport Coding Has Been Waiting For</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div class="oc-page" id="page">
+
+    <!-- NAV -->
+    <nav class="oc-nav">
+      <div class="nav-wordmark">KILL<span>SWITCH</span>.GG</div>
+      <ul class="nav-links">
+        <li>Format</li>
+        <li>Leaderboard</li>
+        <li>Watch <span class="dim">[live]</span></li>
+        <li>For teams</li>
+        <li>Apply</li>
+      </ul>
+      <div class="nav-right">
+        <!-- THEME TOGGLE -->
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <span class="toggle-track">
+            <span class="toggle-thumb"></span>
+            <span class="toggle-label-light">☀</span>
+            <span class="toggle-label-dark">◑</span>
+          </span>
+        </button>
+        <button class="btn-sec">Sign in</button>
+        <button class="btn-prim">Watch live</button>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="oc-hero">
+      <div class="hero-badge"><span class="live">[live]</span> 14,382 watching now</div>
+      <h1 class="hero-h1">Code is the only sport<br>still waiting on its crowd.</h1>
+      <p class="hero-sub">Four developers. One countdown. Thousands of votes shaping the challenge in real time. The esport coding has always been missing — until now.</p>
+      <div class="hero-ctas">
+        <button class="btn-prim">[>] Watch now</button>
+        <button class="btn-sec">[+] Apply to compete</button>
+      </div>
+
+      <!-- TUI MOCKUP -->
+      <div class="tui-mockup">
+        <pre class="tui-ascii">
+ ██╗  ██╗██╗██╗     ██╗     ███████╗██╗    ██╗██╗████████╗ ██████╗██╗  ██╗
+ ██║ ██╔╝██║██║     ██║     ██╔════╝██║    ██║██║╚══██╔══╝██╔════╝██║  ██║
+ █████╔╝ ██║██║     ██║     ███████╗██║ █╗ ██║██║   ██║   ██║     ███████║
+ ██╔═██╗ ██║██║     ██║     ╚════██║██║███╗██║██║   ██║   ██║     ██╔══██║
+ ██║  ██╗██║███████╗███████╗███████║╚███╔███╔╝██║   ██║   ╚██████╗██║  ██║
+ ╚═╝  ╚═╝╚═╝╚══════╝╚══════╝╚══════╝ ╚══╝╚══╝ ╚═╝   ╚═╝    ╚═════╝╚═╝  ╚═╝</pre>
+
+        <div class="tui-arena">
+          <div class="tui-screen">
+            <div class="tui-screen-hd"><span class="name">@priya_dev</span><span class="rank rank-1">[1st]</span></div>
+            <div><span class="tl">const</span> solve = <span class="tf">memo</span>(</div>
+            <div>  (n) => {</div>
+            <div>    <span class="tl">if</span> (n &lt; <span class="tn">2</span>) <span class="tl">return</span> n<span class="cursor"></span></div>
+            <div>    <span class="tl">return</span> s(n<span class="tn">-1</span>)</div>
+            <div>      + s(n<span class="tn">-2</span>)</div>
+            <div class="test-pass" style="margin-top:6px;">18/20 tests ████████░░</div>
+          </div>
+          <div class="tui-screen">
+            <div class="tui-screen-hd"><span class="name">@rkcodes</span><span class="rank rank-2">[2nd]</span></div>
+            <div><span class="tl">function</span> <span class="tf">dp</span>(n) {</div>
+            <div>  <span class="tl">let</span> a=<span class="tn">0</span>, b=<span class="tn">1</span></div>
+            <div>  <span class="tl">for</span>(i=<span class="tn">0</span>;i&lt;n;i++)<span class="cursor"></span></div>
+            <div>    [a,b]=[b,a+b]</div>
+            <div>  <span class="tl">return</span> a</div>
+            <div class="test-warn" style="margin-top:6px;">14/20 tests ███████░░░</div>
+          </div>
+          <div class="tui-screen">
+            <div class="tui-screen-hd"><span class="name">@moritz_w</span><span class="rank rank-3">[3rd]</span></div>
+            <div><span class="tl">import</span> { fib }</div>
+            <div>  <span class="tl">from</span> <span class="ts">'@math/seq'</span></div>
+            <div><span class="tl">const</span> ans = fib(</div>
+            <div>  parseInt(<span class="tf">input</span>())<span class="cursor"></span></div>
+            <div>)</div>
+            <div class="test-warn" style="margin-top:6px;">11/20 tests ████░░░░░░</div>
+          </div>
+          <div class="tui-screen">
+            <div class="tui-screen-hd"><span class="name">@amelia_hx</span><span class="rank rank-3">[4th]</span></div>
+            <div><span class="tl">def</span> <span class="tf">fib</span>(n: int):</div>
+            <div>  a, b = <span class="tn">0</span>, <span class="tn">1</span></div>
+            <div>  <span class="tl">while</span> n > <span class="tn">0</span>:<span class="cursor"></span></div>
+            <div>    a,b=b,a+b</div>
+            <div>    n -= <span class="tn">1</span></div>
+            <div class="test-fail" style="margin-top:6px;">6/20 tests  ██░░░░░░░░</div>
+          </div>
+        </div>
+
+        <div class="tui-bar">
+          <span class="live-tag">● LIVE</span>
+          <span>Round 2 of 3</span>
+          <span>fibonacci(n) — hard</span>
+          <div class="vote-chips">
+            <span class="vote-label">vote:</span>
+            <button class="vote-chip active">[+] memory limit</button>
+            <button class="vote-chip">[-] halve timer</button>
+            <button class="vote-chip">[-] no built-ins</button>
+          </div>
+          <span class="timer">11:42</span>
+          <span class="viewers">14,382 watching</span>
+        </div>
+
+        <div class="tui-hints">
+          <span>[tab]</span> switch screen &nbsp;
+          <span>[v]</span> vote modifier &nbsp;
+          <span>[ctrl-p]</span> leaderboard &nbsp;
+          <span>[esc]</span> exit
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <div class="stat-rule"></div>
+    <section class="stat-grid">
+      <div class="stat-cell">
+        <div class="stat-num">14K+</div>
+        <div class="stat-cap">Peak concurrent viewers per episode</div>
+      </div>
+      <div class="stat-cell stat-cell-mid">
+        <div class="stat-num">240K</div>
+        <div class="stat-cap">Audience votes cast per episode</div>
+      </div>
+      <div class="stat-cell">
+        <div class="stat-num">4</div>
+        <div class="stat-cap">Developers. One winner. No pausing.</div>
+      </div>
+    </section>
+
+    <!-- WHAT IS KILLSWITCH -->
+    <section class="oc-section section-border">
+      <div class="sec-heading">[+] What is Killswitch?</div>
+      <div class="sec-rule"></div>
+      <p class="sec-sub">Millions of people watch strangers play chess on Twitch. Programming is harder and higher-stakes — but the format has never been designed for an audience. Killswitch fixes that.</p>
+      <div class="list-rows">
+        <div class="list-row"><span class="marker">[+]</span><span><span class="label">Split-screen arena</span><span class="desc">All four dev screens visible in parallel — editors, terminal output, and test results updating live.</span></span></div>
+        <div class="list-row"><span class="marker">[+]</span><span><span class="label">Audience modifiers</span><span class="desc">The crowd votes on live constraints mid-match. Memory limits, banned functions, bonus objectives. Applied instantly.</span></span></div>
+        <div class="list-row"><span class="marker">[+]</span><span><span class="label">Shared countdown</span><span class="desc">A single clock creates shared dread. Everyone watching knows exactly how much runway is left.</span></span></div>
+        <div class="list-row"><span class="marker">[+]</span><span><span class="label">Season leaderboard</span><span class="desc">Rankings accumulate across episodes. Returning competitors carry their reputation — newcomers arrive with something to prove.</span></span></div>
+        <div class="list-row"><span class="marker">[+]</span><span><span class="label">Stream-first design</span><span class="desc">The arena layout, overlays, and pacing are built for broadcast — not screen-recorded dev logs patched together.</span></span></div>
+        <div class="list-row"><span class="marker">[~]</span><span><span class="label">Team mode</span><span class="desc">Two-person teams. One driver at a time. The handoff mechanic creates its own drama. — beta</span></span></div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS + MODIFIERS -->
+    <section class="oc-section section-border two-col">
+      <div>
+        <div class="sec-heading">[>] How it works</div>
+        <div class="sec-rule"></div>
+        <p class="sec-sub" style="margin-bottom:20px;">Every episode runs a single structured match. The problem is hard. The clock is public. The audience is the fifth player.</p>
+        <div class="format-grid">
+          <div class="format-cell format-br format-bb">
+            <div class="step">01</div>
+            <div class="title">Problem drop</div>
+            <div class="body">Four contestants receive the same problem simultaneously. Clock starts the moment it displays.</div>
+          </div>
+          <div class="format-cell format-bb">
+            <div class="step">02</div>
+            <div class="title">Audience votes</div>
+            <div class="body">Viewers pick live modifiers — tighter limits, bonus objectives, banned methods. Results apply mid-match.</div>
+          </div>
+          <div class="format-cell format-br">
+            <div class="step">03</div>
+            <div class="title">Buzzer</div>
+            <div class="body">Clock hits zero. Submissions lock. Leaderboard updates. Crowd reacts in real time.</div>
+          </div>
+          <div class="format-cell">
+            <div class="step">04</div>
+            <div class="title">Season standings</div>
+            <div class="body">Points carry forward. Season finalists compete live for a cash prize and a place on the wall.</div>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <div class="sec-heading">[-] Live modifiers</div>
+        <div class="sec-rule"></div>
+        <p class="sec-sub" style="margin-bottom:20px;">The audience isn't just watching — they're steering. Every modifier vote changes what developers have to ship.</p>
+        <div class="modifier-rows">
+          <div class="modifier-row">
+            <span class="marker">[+]</span>
+            <span><span class="mod-title">Memory constraint</span><span class="mod-body">Heap capped at 4MB. All solutions must reconsider their structure.</span></span>
+            <span class="mod-pct"><span class="mod-pct-bar"><span class="mod-pct-fill" style="width:78%;"></span></span>78%</span>
+          </div>
+          <div class="modifier-row">
+            <span class="marker">[-]</span>
+            <span><span class="mod-title">Halve time limit</span><span class="mod-body">Drop from 20 mins to 10. Active vote — applies in 90s.</span></span>
+            <span class="mod-pct"><span class="mod-pct-bar"><span class="mod-pct-fill" style="width:55%;"></span></span>55%</span>
+          </div>
+          <div class="modifier-row">
+            <span class="marker">[+]</span>
+            <span><span class="mod-title">Bonus: O(log n)</span><span class="mod-body">+500 pts for optimal complexity submitted within time.</span></span>
+            <span class="mod-pct"><span class="mod-pct-bar"><span class="mod-pct-fill" style="width:34%;"></span></span>34%</span>
+          </div>
+          <div class="modifier-row">
+            <span class="marker">[x]</span>
+            <span><span class="mod-title">No built-in methods</span><span class="mod-body">Sort, hash, and collection methods all disabled.</span></span>
+            <span class="mod-pct"><span class="mod-pct-bar"><span class="mod-pct-fill" style="width:21%;"></span></span>21%</span>
+          </div>
+          <div class="modifier-row">
+            <span class="marker">[-]</span>
+            <span><span class="mod-title">Language lock</span><span class="mod-body">Everyone must match the first contestant's language. No switching.</span></span>
+            <span class="mod-pct"><span class="mod-pct-bar"><span class="mod-pct-fill" style="width:18%;"></span></span>18%</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="oc-section section-border">
+      <div class="sec-heading">[?] FAQ</div>
+      <div class="sec-rule"></div>
+      <div class="faq-rows">
+        <div class="faq-row">
+          <span class="faq-marker">+</span>
+          <div>
+            <div class="faq-q">Who can apply to compete?</div>
+            <div class="faq-a">Any developer with a GitHub profile and at least one year of professional or active open-source experience. No competitive programming background required — we care about engineers who can ship under pressure.</div>
+          </div>
+        </div>
+        <div class="faq-row">
+          <span class="faq-marker">+</span>
+          <div>
+            <div class="faq-q">How does audience voting actually work?</div>
+            <div class="faq-a">During each match, a live vote opens for 90 seconds. The leading modifier when the poll closes is applied immediately to all four contestants. Voters need a free Killswitch account.</div>
+          </div>
+        </div>
+        <div class="faq-row">
+          <span class="faq-marker">+</span>
+          <div>
+            <div class="faq-q">Where can I watch?</div>
+            <div class="faq-a">Live on Twitch and YouTube simultaneously, with a native web player on killswitch.gg for the split-screen arena view. VODs are posted within 24 hours of each episode.</div>
+          </div>
+        </div>
+        <div class="faq-row">
+          <span class="faq-marker">+</span>
+          <div>
+            <div class="faq-q">Is there a prize?</div>
+            <div class="faq-a">Season finalists compete for a cash prize and a permanent place on the Killswitch wall. Per-episode winners earn ranking points and early access to new features.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WATCH OR COMPETE -->
+    <section class="oc-section section-border">
+      <div class="sec-heading">[~] Watch or compete</div>
+      <div class="sec-rule"></div>
+      <div class="install-strip">
+        <button class="install-tab active" data-url="https://killswitch.gg/live — split-screen arena view">killswitch.gg</button>
+        <button class="install-tab" data-url="https://twitch.tv/killswitchgg — live every Thursday at 8PM EST">twitch</button>
+        <button class="install-tab" data-url="https://youtube.com/@killswitchgg — simultaneous stream + VODs">youtube</button>
+      </div>
+      <div class="install-snippet" id="installSnippet">
+        <span id="snippetText">https://killswitch.gg/live — split-screen arena view</span>
+        <button class="copy-btn" id="copyBtn" aria-label="Copy URL">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+            <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+          </svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <div class="oc-cta">
+      <div class="cta-h">The esport boom coding<br>has been waiting for.</div>
+      <p class="cta-sub">Apply to compete in the next season, or join the audience shaping the match in real time.</p>
+      <div class="cta-btns">
+        <button class="btn-prim">[>] Watch live</button>
+        <button class="btn-sec">[+] Apply to compete</button>
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="oc-footer">
+      <div class="footer-links-row">
+        <div class="footer-link-cell">Format</div>
+        <div class="footer-link-cell">Leaderboard</div>
+        <div class="footer-link-cell">Discord <div class="sub">[join]</div></div>
+        <div class="footer-link-cell">GitHub</div>
+        <div class="footer-link-cell">X / Twitter</div>
+      </div>
+      <div class="footer-bottom">
+        <span>©2026 Killswitch Inc.</span>
+        <div class="footer-bottom-links">
+          <span>Brand</span><span>Privacy</span><span>Terms</span>
+        </div>
+      </div>
+    </footer>
+
+  </div><!-- /.oc-page -->
+
+  <script src="script.js"></script>
+</body>
+</html>
